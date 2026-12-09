@@ -262,25 +262,25 @@ export default function ProductFilters({
             return (
               <div
                 key={product.id}
-                className="flex flex-col justify-between rounded-lg border border-stone-200 bg-white p-5 transition-colors hover:border-stone-300"
+                className="group flex flex-col justify-between rounded-2xl border border-stone-200 bg-white p-5 shadow-xs transition-all duration-300 hover:-translate-y-1 hover:border-indigo-200 hover:shadow-md"
               >
                 <Link href={`/products/${product.id}`} className="block">
-                  <div className="relative h-44 w-full overflow-hidden rounded-lg bg-stone-100">
+                  <div className="relative h-48 w-full overflow-hidden rounded-xl bg-stone-100">
                     <ProductImage
                       src={imageSrc}
                       alt={product.name}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      className="object-cover"
+                      className="object-cover transition-transform duration-500 group-hover:scale-105"
                     />
                   </div>
-                  <p className="mt-4 text-xs font-medium uppercase tracking-wider text-amber-700">
+                  <p className="mt-4 text-xs font-semibold uppercase tracking-wider text-amber-700">
                     {product.brand} · {product.category}
                   </p>
-                  <h2 className="mt-1 line-clamp-1 text-base font-semibold text-stone-900">
+                  <h2 className="mt-1 line-clamp-1 text-lg font-bold text-stone-900 transition-colors group-hover:text-indigo-900">
                     {product.name}
                   </h2>
-                  <p className="mt-1.5 line-clamp-2 text-xs leading-relaxed text-stone-600">
+                  <p className="mt-1.5 line-clamp-2 text-sm leading-relaxed text-stone-600">
                     {product.description}
                   </p>
                 </Link>
