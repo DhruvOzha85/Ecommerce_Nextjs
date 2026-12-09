@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import { getProducts } from "@/lib/services/product.service";
 
@@ -57,7 +57,7 @@ export default async function ElectronicsCategoryPage() {
               >
                 <div>
                   <div className="relative h-44 w-full overflow-hidden rounded-lg bg-stone-100">
-                    <Image
+                    <ProductImage
                       src={product.image || product.images?.[0] || "/images/logo.png"}
                       alt={product.name}
                       fill

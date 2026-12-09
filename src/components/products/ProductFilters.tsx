@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import QuickAddButton from "@/components/products/QuickAddButton";
@@ -266,7 +266,7 @@ export default function ProductFilters({
               >
                 <Link href={`/products/${product.id}`} className="block">
                   <div className="relative h-44 w-full overflow-hidden rounded-lg bg-stone-100">
-                    <Image
+                    <ProductImage
                       src={imageSrc}
                       alt={product.name}
                       fill

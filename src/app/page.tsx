@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import QuickAddButton from "@/components/products/QuickAddButton";
 import { getStorefrontHighlights } from "@/lib/services/product.service";
@@ -109,7 +109,7 @@ export default async function Home() {
               >
                 <Link href={`/products/${item.id}`} className="block">
                   <div className="relative h-48 w-full overflow-hidden rounded-xl bg-stone-100">
-                    <Image
+                    <ProductImage
                       src={img}
                       alt={item.name}
                       fill
@@ -180,7 +180,7 @@ export default async function Home() {
                 >
                   <Link href={`/products/${item.id}`} className="block">
                     <div className="relative h-48 w-full overflow-hidden rounded-xl bg-stone-100">
-                      <Image
+                      <ProductImage
                         src={img}
                         alt={item.name}
                         fill

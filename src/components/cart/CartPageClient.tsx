@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import { useSession } from "next-auth/react";
 import { syncCartToServerIfLoggedIn } from "@/lib/cart-sync";
@@ -127,7 +127,7 @@ export default function CartPageClient() {
               >
                 <div className="flex items-center gap-4">
                   <div className="relative h-20 w-20 shrink-0 overflow-hidden rounded-xl border border-stone-200 bg-stone-100">
-                    <Image
+                    <ProductImage
                       src={item.image || "/images/logo.png"}
                       alt={item.name}
                       fill

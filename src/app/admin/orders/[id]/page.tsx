@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AdminOrderActions from "@/components/admin/AdminOrderActions";
@@ -83,7 +83,7 @@ export default async function AdminOrderDetailPage({
             >
               <div className="flex items-center gap-3">
                 <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded border border-stone-200 bg-stone-100">
-                  <Image
+                  <ProductImage
                     src={item.image || "/images/logo.png"}
                     alt={item.name}
                     fill

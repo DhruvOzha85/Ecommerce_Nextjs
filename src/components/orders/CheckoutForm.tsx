@@ -1,7 +1,7 @@
 "use client";
 
 import { useState, useTransition } from "react";
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import { useRouter } from "next/navigation";
 import { zodResolver } from "@hookform/resolvers/zod";
@@ -348,7 +348,7 @@ export default function CheckoutForm({
             >
               <div className="flex items-center gap-3">
                 <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded border border-stone-200 bg-stone-100">
-                  <Image
+                  <ProductImage
                     src={item.image || "/images/logo.png"}
                     alt={item.name}
                     fill

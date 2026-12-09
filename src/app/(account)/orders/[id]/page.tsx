@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import OrderActionPanel from "@/components/orders/OrderActionPanel";
@@ -65,7 +65,7 @@ export default async function OrderDetailPage({ params }: OrderDetailPageProps) 
             >
               <div className="flex items-center gap-3">
                 <div className="relative h-14 w-14 shrink-0 overflow-hidden rounded border border-stone-200 bg-stone-100">
-                  <Image
+                  <ProductImage
                     src={item.image || "/images/logo.png"}
                     alt={item.name}
                     fill

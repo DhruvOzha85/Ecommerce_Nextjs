@@ -1,4 +1,4 @@
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import DeleteProductButton from "@/components/admin/DeleteProductButton";
 import { getProducts } from "@/lib/services/product.service";
@@ -129,7 +129,7 @@ export default async function AdminProductsPage({
                 <td className="py-3.5 pr-4">
                   <div className="flex items-center gap-3">
                     <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded border border-stone-200 bg-stone-100">
-                      <Image
+                      <ProductImage
                         src={product.image || product.images?.[0] || "/images/logo.png"}
                         alt={product.name}
                         fill

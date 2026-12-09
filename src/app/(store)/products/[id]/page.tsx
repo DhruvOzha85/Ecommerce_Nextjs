@@ -1,5 +1,5 @@
 import { Suspense } from "react";
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import InteractiveWrapper from "@/components/products/InteractiveWrapper";
@@ -74,7 +74,7 @@ export default async function ProductDetailPage({
         <div className="grid gap-8 md:grid-cols-[260px_1fr]">
           <div className="space-y-3">
             <div className="relative h-64 w-full overflow-hidden rounded-lg border border-stone-200 bg-white">
-              <Image
+              <ProductImage
                 src={imageSrc}
                 alt={product.name}
                 fill
@@ -89,7 +89,7 @@ export default async function ProductDetailPage({
                     key={`${imgUrl}-${idx}`}
                     className="relative h-14 overflow-hidden rounded border border-stone-200 bg-white"
                   >
-                    <Image
+                    <ProductImage
                       src={imgUrl}
                       alt={`${product.name} ${idx + 1}`}
                       fill
@@ -192,7 +192,7 @@ export default async function ProductDetailPage({
                 className="rounded-lg border border-stone-200 p-4 transition-colors hover:bg-stone-50"
               >
                 <div className="relative h-32 w-full overflow-hidden rounded bg-stone-100">
-                  <Image
+                  <ProductImage
                     src={rel.image || rel.images?.[0] || "/images/logo.png"}
                     alt={rel.name}
                     fill

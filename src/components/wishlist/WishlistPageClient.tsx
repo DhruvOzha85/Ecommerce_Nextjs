@@ -1,6 +1,6 @@
 "use client";
 
-import Image from "next/image";
+import ProductImage from "@/components/ui/ProductImage";
 import Link from "next/link";
 import { useWishlistStore } from "@/lib/stores/wishlist.store";
 
@@ -52,7 +52,7 @@ export default function WishlistPageClient() {
             <div>
               <Link href={`/products/${item.productId}`}>
                 <div className="relative h-40 w-full overflow-hidden rounded-lg bg-stone-100">
-                  <Image
+                  <ProductImage
                     src={item.image || "/images/logo.png"}
                     alt={item.name}
                     fill
