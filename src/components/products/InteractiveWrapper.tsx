@@ -15,7 +15,7 @@ export default function InteractiveWrapper({
     <div
       className={`rounded-xl border p-6 transition-colors ${
         highlighted
-          ? "border-teal-600 bg-indigo-50/40"
+          ? "border-indigo-500 bg-indigo-50/40"
           : "border-stone-200 bg-stone-50"
       }`}
     >

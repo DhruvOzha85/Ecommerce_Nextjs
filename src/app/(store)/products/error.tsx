@@ -15,8 +15,8 @@ export default function ProductsError({
         Something went wrong!
       </h2>
       <p className="mt-2 max-w-xl text-sm text-stone-600">
-        Unable to load products from the API server right now. Please make sure
-        the Express API server is running and try again.
+        Unable to load products right now. Please check your connection and try
+        again.
       </p>
 
       <div className="mt-6">
